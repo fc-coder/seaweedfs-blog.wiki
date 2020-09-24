@@ -1,7 +1,4 @@
 
-### seaweedfs 不使用 Filer Server
-
-seaweedfs is divided into three main modules: Master Server, Volume Server, Filer Server. For those who don’t care about the image address mapping, you can give up using Filer Server, upload the image directly to Volume Server, and use the address returned by Volume Server to access:
 
 java-example：
 ```
